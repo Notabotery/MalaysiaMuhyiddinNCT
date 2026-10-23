@@ -31942,6 +31942,9 @@ var party_cohesion = 0;
 var ideology = 4;
 
 // Minor Variables
+// Coup progress. This is the progress for the coup. The coup starts at a value of 0
+var coup_points = 0;
+
 // Sabah Election Variable. Represents the strength of PN in Sabah. Higher values lead to more positive outcomes in Sabah
 var sabah_points = 0;
 
@@ -31982,6 +31985,7 @@ var coaText = "grumbling.";
 var covText = "COVID-19 hasn't reached our shores.";
 var cohText = "breaking apart at the seams.";
 var ideText = "Conservative";
+var coupText = "there is no coup."
 
 // Credit to Astro
 e=campaignTrail_temp
@@ -32060,6 +32064,19 @@ function ideologyTranslate() {
     }
 }
 
+function coupTranslate() {
+    if (coup_points >= 6) {
+        return ' <span style="color:#004d00; font-weight:bold"> is inevitable</span>. (<span style="color:#004d00; font-weight:bold">' + coup_points + '</span>)';
+    } else if (coup_points >= 4) {
+        return ' <span style="color:green; font-weight: bold"> is gathering strength</span>. (<span style="color:green; font-weight:bold">' + coup_points + '</span>)';
+    } else if (coup_points >= 2) {
+        return ' <span style="color:goldenrod; font-weight: bold"> is gaining traction</span>. (<span style="color:goldenrod; font-weight:bold">' + coup_points + '</span>)';
+    } else if (coup_points >= 1) {
+        return '<span style="color:indianred; font-weight: bold"> is being drafted out</span>. (<span style="color:indianred; font-weight:bold">' + coup_points + '</span>)';
+    } else {
+        return '<span style="color:red; font-weight: bold"> has not begun</span>. (<span style="color:red; font-weight:bold">' + coup_points + '</span>)';
+    }
+}
 
 function changePatience(value){
     console.log('Changing patience by %d to %d', value, patience + value);
@@ -32082,7 +32099,7 @@ function changeCohesion(value){
 }
 
 function changeIdeology(value){
-    console.log('Changing party cohesion by %d to %d', value, ideology + value);
+    console.log('Changing ideology by %d to %d', value, ideology + value);
     ideology += value;
 }
 
@@ -32121,6 +32138,7 @@ function openHeadquarter() {
     covText = covidTranslate();
     cohText = cohesionTranslate();
     ideText = ideologyTranslate();
+    coupText = coupTranslate();
 
     let questions = document.querySelector(".inner_window_question");
 
@@ -32235,6 +32253,13 @@ function openHeadquarter() {
     e.style.color = 'black';
     e.style.margin = '8px';
     leftCol.appendChild(e);
+
+    // Coup Progress
+    let f = document.createElement('p');
+    f.innerHTML = 'The coup is' + coupText;
+    f.style.color = 'black';
+    f.style.margin = '8px';
+    leftCol.appendChild(f);
 
     // Image
     /*
