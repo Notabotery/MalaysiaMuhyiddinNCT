@@ -5,7 +5,7 @@ const introTitle = document.querySelector("#inner_window_1 h3");
 	introTitle.textContent = "Do you have what it takes to destroy Malaysian democracy?";
   }
 
-document.getElementById("inner_window_1").children[1].innerHTML = `<li>You will navigate the filth that is parliamentary politics. </li><li>The answers will affect your popularity for better or worse, both nationally and in individual constituencies. </li><li>Walk the fine line between ideological dogma and convenient opportunism. </li><li>Additionally, the game has been modified to support the sidestepping of fairness and justice. </li>`;
+document.getElementById("inner_window_1").children[1].innerHTML = `<li>You will navigate the filth that is parliamentary politics. </li><li>The answers will affect your popularity for better or worse, both nationally and in individual constituencies. </li><li>Walk the fine line between ideological dogma and convenient opportunism.</li> <li>Use a combination of racism, populism, zealotry and a little bit of corruption to control the masses.</li> <li>Additionally, the game has been modified to support the sidestepping of fairness and justice. </li>`;
 
 let z = new MutationObserver((mutationsList, observer) => {
     let runningMateSummary = document.querySelector("#running_mate_summary");

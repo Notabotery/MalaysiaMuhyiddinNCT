@@ -55,7 +55,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1300,
         "fields": {
             "priority": 1,
-            "description": "From its inception Pakatan Harapan was but a ploy to get us into power and eventually oust the Chinese and Anwar from politics, forever. The handshake with Lim Kit Siang was just a temporary truce with the devil, not a peace treaty. We have dragged our feet as long as possible to delay progress on their manifesto, but smoke and mirrors can only take us so far. There’s already a palpable sense of betrayal within the national atmosphere. Of course it was never meant to be for them, their delusions were never going to be fulfilled. We are racing against the clock before Anwar gets suspicious. ",
+            "description": "From its inception Pakatan Harapan was but a ploy to get us into power and eventually oust the Chinese and Anwar from politics, forever. The handshake with Lim Kit Siang was merely a truce with the devil, not a peace treaty. We have dragged our feet as long as possible to delay progress on their manifesto, but smoke and mirrors can only take us so far. There’s already a palpable sense of betrayal within the national atmosphere. Of course, it was never meant to be, their delusions were never going to be fulfilled. We are however racing against the clock before Anwar gets suspicious. ",
             "likelihood": 1
         }
     },
@@ -4015,7 +4015,7 @@ campaignTrail_temp.issues_json = [
             "name": "Identity Politics",
             "description": "The main issue in Malaysian politics, even more than class or corruption is ethnicity. Malays and non-Malays tend to live siloed lives, consume different media and rarely marry interethnically. Ethnicity accurately predicts party lines almost cleanly. So far no party has managed to transcend this divide.",
             "stance_1": "Nazi Goreng",
-            "stance_desc_1": 0,
+            "stance_desc_1": "'Malaysia was built on the social contract that Malays - I mean Bumiputera - are the masters of this land, while these non-Malays are welcomed as guests and given citizenship. But nowadays, these guests, despite them controlling the economy, want more power. <i>Mereka semua tamak. Macam Belanda minta tanah.</i>'",
             "stance_2": "Malay Majority",
             "stance_desc_2": 0,
             "stance_3": "Malay Plurality",
@@ -4027,7 +4027,7 @@ campaignTrail_temp.issues_json = [
             "stance_6": "Other Majority",
             "stance_desc_6": 0,
             "stance_7": "Jewish-Christian Agenda",
-            "stance_desc_7": 0,
+            "stance_desc_7": "'We pay the taxes, we run the companies and we are the ones who work the productive jobs. We're the ones funding Malaysia and yet these people only know how to breed and ask for handouts from the government. They may never see us as Malaysians but we're keeping this damned place running!'",
             "election": 21
         }
     },
@@ -4038,7 +4038,7 @@ campaignTrail_temp.issues_json = [
             "name": "Piety",
             "description": "How Islamic a parliament constituency is. Seats in the north and east of the peninsula tend to lean more Islamic while those on the south and west coast less so. Sarawak is the most unislamic state as it is Christian.",
             "stance_1": "Taliban",
-            "stance_desc_1": 0,
+            "stance_desc_1": "'Why can't they control their <i>nafsu</i>? Their women go about free-hair, they go to concerts and they even have mixed gender concerts! They are straying further from <i>Allah</i>. <i>Dunia ni ibarat mimpi sahaja.</i>'",
             "stance_2": "True Believers",
             "stance_desc_2": 0,
             "stance_3": "Lost Muslims",
@@ -4050,7 +4050,7 @@ campaignTrail_temp.issues_json = [
             "stance_6": "Kafirs",
             "stance_desc_6": 0,
             "stance_7": "Dajjal's Chosen",
-            "stance_desc_7": 0,
+            "stance_desc_7": "'Why can't these people just leave us alone? JAKIM gets billions to harass folks yet they keep asking for more.'",
             "election": 21
         }
     },
@@ -4061,9 +4061,9 @@ campaignTrail_temp.issues_json = [
             "name": "Corruption",
             "description": "Corruption used to be an open secret among Malaysian politicians in the past - Nothing wrong with pocketing a little while enriching the people. The 1MDB scandal, with the scale and the imposition of higher sales taxes has made corruption unacceptable to reform-minded voters. Mostly to the detriment of BN.",
             "stance_1": "Bersihkan Malaysia!",
-            "stance_desc_1": 0,
+            "stance_desc_1": "'I was with Bersih in `07. I tasted tear gas for the first time. In `11, I was blasted with a water cannon. A decade of jail time is not enough for Najib or for UMNO cronies, for that matter.'",
             "stance_2": "Bersihkan Malaysia!",
-            "stance_desc_2": 0,
+            "stance_desc_2": "'I was with Bersih in `07. I tasted tear gas for the first time. In `11, I was blasted with a water cannon. A decade of jail time is not enough for Najib or for UMNO cronies, for that matter.'",
             "stance_3": "Strongly Oppose",
             "stance_desc_3": 0,
             "stance_4": "Oppose",
