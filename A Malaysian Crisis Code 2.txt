@@ -12,6 +12,41 @@ function getQuestionNumberFromPk(pk) {
 cyoAdventure = function (a) {
     ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length-1];
 
+    if([6115].includes(ans)) {
+        changeCoupPoints(2);
+    }
+
+    if([6109].includes(ans)) {
+        changeCoupPoints(1);
+    }
+
+    if([6114].includes(ans)) {
+        changeCoupPoints(-1);
+    }
+
+    if([52990].includes(ans)){
+        changeCoalition(1);
+    }
+
+    if([6113].includes(ans)){
+        changeCoalition(2);
+    }
+
+    if([6112].includes(ans)){
+        changeCoalition(-1);
+    }
+
+    if([6112].includes(ans)){
+        changeCohesion(1);
+    }
+
+    if([52990].includes(ans)){
+        changeIdeology(2);
+    }
+
+    if([6112].includes(ans)){
+        changeIdeology(-1);
+    }
 }
 
 campaignTrail_temp.questions_json = [
@@ -31985,7 +32020,7 @@ var coaText = "grumbling.";
 var covText = "COVID-19 hasn't reached our shores.";
 var cohText = "breaking apart at the seams.";
 var ideText = "Conservative";
-var coupText = "there is no coup."
+var coupText = "has not begun."
 
 // Credit to Astro
 e=campaignTrail_temp
@@ -32072,7 +32107,7 @@ function coupTranslate() {
     } else if (coup_points >= 2) {
         return ' <span style="color:goldenrod; font-weight: bold"> is gaining traction</span>. (<span style="color:goldenrod; font-weight:bold">' + coup_points + '</span>)';
     } else if (coup_points >= 1) {
-        return '<span style="color:indianred; font-weight: bold"> is being drafted out</span>. (<span style="color:indianred; font-weight:bold">' + coup_points + '</span>)';
+        return '<span style="color:indianred; font-weight: bold"> is being planned out</span>. (<span style="color:indianred; font-weight:bold">' + coup_points + '</span>)';
     } else {
         return '<span style="color:red; font-weight: bold"> has not begun</span>. (<span style="color:red; font-weight:bold">' + coup_points + '</span>)';
     }
@@ -32101,6 +32136,11 @@ function changeCohesion(value){
 function changeIdeology(value){
     console.log('Changing ideology by %d to %d', value, ideology + value);
     ideology += value;
+}
+
+function changeCoupPoints(value){
+    console.log('Changing coup points by %d to %d', value, coup_points + value);
+    coup_points += value;
 }
 
 function addHeadquarterButton() {
@@ -32155,6 +32195,7 @@ function openHeadquarter() {
     hqDiv.style.display = 'flex'; // Set layout to flex to allow columns
     hqDiv.style.color = 'white';
     hqDiv.style.backgroundColor = '#dbdbdb';
+
     // hqDiv.style.backgroundImage = 'url(https://itsastronomical.com/assets/1912/wilsonbg.png)'; // Set background image. I would recommend using the same file size as the original image, ~959 x 327. Otherwise it will stretch the image. Comment or remove this line of text if you don't want a background image and instead want hqDiv.style.backgroundColor to set your background color
     hqDiv.style.border = '5px solid black';
     hqDiv.style.borderRadius = '10px';
@@ -32256,7 +32297,7 @@ function openHeadquarter() {
 
     // Coup Progress
     let f = document.createElement('p');
-    f.innerHTML = 'The coup is' + coupText;
+    f.innerHTML = 'The coup' + coupText;
     f.style.color = 'black';
     f.style.margin = '8px';
     leftCol.appendChild(f);
