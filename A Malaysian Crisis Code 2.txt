@@ -29599,19 +29599,29 @@ campaignTrail_temp.answer_score_global_json = [
         "pk": 4003,
         "fields": {
             "answer": 6109,
-            "candidate": 301,
+            "candidate": 300,
             "affected_candidate": 301,
-            "global_multiplier": 0.061
+            "global_multiplier": -0.01
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 4079,
+        "pk": 4004,
         "fields": {
             "answer": 6109,
-            "candidate": 301,
-            "affected_candidate": 301,
-            "global_multiplier": 0.003
+            "candidate": 300,
+            "affected_candidate": 307,
+            "global_multiplier": 0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 4005,
+        "fields": {
+            "answer": 6109,
+            "candidate": 300,
+            "affected_candidate": 300,
+            "global_multiplier": 0.005
         }
     },
     {
@@ -29957,56 +29967,6 @@ campaignTrail_temp.answer_score_global_json = [
 ]
 
 campaignTrail_temp.answer_score_issue_json = [
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3132,
-        "fields": {
-            "answer": 6109,
-            "issue": 110,
-            "issue_score": -0.3375,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3133,
-        "fields": {
-            "answer": 6109,
-            "issue": 111,
-            "issue_score": -0.0375,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3134,
-        "fields": {
-            "answer": 6109,
-            "issue": 112,
-            "issue_score": -0.3875,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3135,
-        "fields": {
-            "answer": 6109,
-            "issue": 113,
-            "issue_score": -0.2375,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3136,
-        "fields": {
-            "answer": 6109,
-            "issue": 114,
-            "issue_score": -0.4875,
-            "issue_importance": 1
-        }
-    },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 3141,
