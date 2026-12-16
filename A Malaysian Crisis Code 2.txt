@@ -4038,7 +4038,7 @@ campaignTrail_temp.issues_json = [
             "name": "Piety",
             "description": "How Islamic a parliament constituency is. Seats in the north and east of the peninsula tend to lean more Islamic while those on the south and west coast less so. Sarawak is the most unislamic state as it is Christian.",
             "stance_1": "Taliban",
-            "stance_desc_1": "'Why can't they control their <i>nafsu</i>? Their women go about free-hair, they go to concerts and they even have mixed gender concerts! They are straying further from <i>Allah</i>. <i>Dunia ni ibarat mimpi sahaja.</i>'",
+            "stance_desc_1": "'Why can't they control their <i>nafsu</i>? Their women go about free-hair, they go to concerts and they even have mixed gender cinemas! They are straying further from <i>Allah</i>. <i>Dunia ni ibarat mimpi sahaja.</i>'",
             "stance_2": "True Believers",
             "stance_desc_2": 0,
             "stance_3": "Lost Muslims",
@@ -29589,19 +29589,19 @@ campaignTrail_temp.answer_score_global_json = [
         "pk": 4002,
         "fields": {
             "answer": 6112,
-            "candidate": 301,
-            "affected_candidate": 301,
-            "global_multiplier": 0.0625
+            "candidate": 300,
+            "affected_candidate": 307,
+            "global_multiplier": -0.007
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 4003,
         "fields": {
-            "answer": 6109,
+            "answer": 52990,
             "candidate": 300,
-            "affected_candidate": 301,
-            "global_multiplier": -0.01
+            "affected_candidate": 307,
+            "global_multiplier": -0.004
         }
     },
     {
@@ -29611,7 +29611,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 6109,
             "candidate": 300,
             "affected_candidate": 307,
-            "global_multiplier": 0.005
+            "global_multiplier": 0.009
         }
     },
     {
@@ -29621,17 +29621,17 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 6109,
             "candidate": 300,
             "affected_candidate": 300,
-            "global_multiplier": 0.005
+            "global_multiplier": 0.011
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 4080,
+        "pk": 4003,
         "fields": {
-            "answer": 6112,
-            "candidate": 301,
+            "answer": 6109,
+            "candidate": 300,
             "affected_candidate": 301,
-            "global_multiplier": 0.001
+            "global_multiplier": -0.02
         }
     },
     {
@@ -29972,38 +29972,8 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 3141,
         "fields": {
             "answer": 6112,
-            "issue": 110,
-            "issue_score": -0.4875,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3142,
-        "fields": {
-            "answer": 6112,
-            "issue": 111,
-            "issue_score": -0.2875,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3143,
-        "fields": {
-            "answer": 6112,
-            "issue": 113,
-            "issue_score": -0.2875,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3144,
-        "fields": {
-            "answer": 6112,
-            "issue": 114,
-            "issue_score": -0.5375,
+            "issue": 112,
+            "issue_score": -0.2,
             "issue_importance": 1
         }
     },
@@ -30012,18 +29982,8 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 3145,
         "fields": {
             "answer": 6113,
-            "issue": 110,
-            "issue_score": -0.5375,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 3146,
-        "fields": {
-            "answer": 6113,
-            "issue": 114,
-            "issue_score": -0.6875,
+            "issue": 112,
+            "issue_score": 0.575,
             "issue_importance": 1
         }
     },
