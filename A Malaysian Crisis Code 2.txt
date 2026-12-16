@@ -29626,7 +29626,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 4003,
+        "pk": 4006,
         "fields": {
             "answer": 6109,
             "candidate": 300,
@@ -31294,6 +31294,16 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 6203,
             "issue": 114,
             "issue_score": -0.5375,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 53001,
+        "fields": {
+            "answer": 52990,
+            "issue": "110",
+            "issue_score": 0.2,
             "issue_importance": 1
         }
     }
