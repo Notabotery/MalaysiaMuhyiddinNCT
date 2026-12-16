@@ -29973,7 +29973,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 6112,
             "issue": 112,
-            "issue_score": -0.2,
+            "issue_score": -0.625,
             "issue_importance": 1
         }
     },
@@ -29983,7 +29983,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 6113,
             "issue": 112,
-            "issue_score": 0.575,
+            "issue_score": 0.35,
             "issue_importance": 1
         }
     },
@@ -31302,8 +31302,38 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 53001,
         "fields": {
             "answer": 52990,
-            "issue": "110",
+            "issue": 110,
             "issue_score": 0.7,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 53002,
+        "fields": {
+            "answer": 52989,
+            "issue": 112,
+            "issue_score": -0.3,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 53003,
+        "fields": {
+            "answer": 52989,
+            "issue": "110",
+            "issue_score": -0.55,
+            "issue_importance": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 53004,
+        "fields": {
+            "answer": 52989,
+            "issue": 113,
+            "issue_score": -0.475,
             "issue_importance": 1
         }
     }
@@ -31895,7 +31925,7 @@ function applyTooltipsToObject(obj) {
 var patience = 3;
 
 // Coalition Cooperativeness. This represents how much the other parties in PN (PAS and to a lesser extent, BN) is willing to cooperate
-var coalition_coop = 3;
+var coalition_coop = 0;
 
 // COVID handling. It starts at 0 and ticks up over time, showing the effectiveness of measures in fighting covid. This value correlates with Covid deaths
 var covid = 0;
