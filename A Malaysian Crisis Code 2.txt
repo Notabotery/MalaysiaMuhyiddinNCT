@@ -16,11 +16,11 @@ cyoAdventure = function (a) {
         changeCoupPoints(2);
     }
 
-    if([6109].includes(ans)) {
+    if([6109, 52989].includes(ans)) {
         changeCoupPoints(1);
     }
 
-    if([6114].includes(ans)) {
+    if([6114, 52990].includes(ans)) {
         changeCoupPoints(-1);
     }
 
@@ -29591,7 +29591,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 6112,
             "candidate": 300,
             "affected_candidate": 307,
-            "global_multiplier": -0.007
+            "global_multiplier": -0.0075
         }
     },
     {
@@ -29601,7 +29601,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 52990,
             "candidate": 300,
             "affected_candidate": 307,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.005
         }
     },
     {
@@ -31303,7 +31303,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 52990,
             "issue": "110",
-            "issue_score": 0.2,
+            "issue_score": 0.7,
             "issue_importance": 1
         }
     }
